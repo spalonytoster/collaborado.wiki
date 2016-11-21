@@ -1,0 +1,1 @@
+Opieramy się na GitHub flow https://guides.github.com/introduction/flow/.
