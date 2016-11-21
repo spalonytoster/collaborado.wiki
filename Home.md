@@ -1,1 +1,1 @@
-Welcome to the collaborado wiki!
+Tutaj będzie się znajdować dokumentacja.
