@@ -1,0 +1,2 @@
+Stosujemy się do stylu Angular 2, czyli podejście gdzie zachodzi tylko jeden kierunek przepływu danych (one-way data flow).
+Komunikację między child components realizujemy poprzez wspólny parent (przykład: http://plnkr.co/edit/ODuY5Mp9HhbqA31G4w3t?p=preview).
